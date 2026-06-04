@@ -178,6 +178,13 @@ app_license = "mit"
 # 	"frappe.desk.doctype.event.event.get_events": "leopardsms.event.get_events"
 # }
 #
+# To route Frappe's built-in SMS sending through SMS Leopard, uncomment the
+# following. Left disabled by default so it does not interfere with any other
+# SMS gateway configured on this site.
+# override_whitelisted_methods = {
+# 	"frappe.core.doctype.sms_settings.sms_settings.send_sms": "leopardsms.utils.smsleopard.send_sms_frappe_compat"
+# }
+#
 # each overriding function accepts a `data` argument;
 # generated from the base implementation of the doctype dashboard,
 # along with any modifications made in other Frappe apps
